@@ -1,8 +1,8 @@
-# AWS_Escola_Da_Nuvem_AWS_Budgets
+# AWS_Escola_Da_Nuvem_Automating_EC2_Termination
 
-## 🧩 Lab – Creating an AWS Budget with AWS Budgets
+## 🧩 Lab – Automating EC2 Instance Termination with AWS
 
-This lab provides step-by-step guidance on how to configure a spending budget in AWS using the AWS Budgets service. The activity includes creating the budget, configuring email alerts, and verifying the applied settings.
+This lab focuses on creating and managing IAM policies and Lambda functions on AWS, with an emphasis on automation and integration between services. The goal is to allow EC2 instances to be automatically terminated through an EventBridge trigger.
 
 ---
 
@@ -10,22 +10,25 @@ This lab provides step-by-step guidance on how to configure a spending budget in
 
 This lab teaches you how to:
 
-- Access the AWS Budgets service via the AWS Management Console  
-- Create a budget with a custom limit  
-- Configure email alerts based on usage percentages  
-- Validate the budget creation and test automatic notifications  
+- Create an IAM policy that allows EC2 instances to be terminated  
+- Create and configure a Lambda function using Python  
+- Attach the IAM policy to the Lambda execution role  
+- Configure an EventBridge trigger to execute the Lambda function automatically  
+- Adjust the Lambda timeout and runtime handler  
 
 ---
 
-## 📘 Scenario
+## 🚀 Steps to Complete the Lab
 
-You are a beginner developer or student using AWS for learning and testing purposes.  
-
-To avoid billing surprises and keep your spending under control, it is essential to configure a budget with automatic alerts.
-
-This lab simulates the creation of a simple budget with a limit of **US$ 10**, including an email notification triggered when **10%** of that amount has been consumed.
-
-📸 Submit a screenshot as proof that you have correctly configured the budget and the alert.
+1. Create an IAM policy that permits terminating EC2 instances  
+2. Create an IAM role for Lambda  
+3. Attach the IAM policy to the Lambda role  
+4. Create a Lambda function using Python  
+5. Configure the Lambda handler  
+6. Set the timeout to 10 seconds  
+7. Create an EventBridge scheduled rule  
+8. Test the automation by creating an EC2 instance  
+9. Delete all created resources after the lab  
 
 ---
 
@@ -46,7 +49,3 @@ This lab simulates the creation of a simple budget with a limit of **US$ 10**, i
 ![Architecture 6](https://github.com/user-attachments/assets/30666c7d-d5c8-4a02-b3f5-73a3b25ef3d8)
 
 ![Architecture 7](https://github.com/user-attachments/assets/0701caa3-e64c-43ed-8480-732e5599c1c4)
-
-
-
-
